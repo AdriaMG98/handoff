@@ -1,0 +1,10 @@
+{
+  "name": "handoff",
+  "version": "1.0.0",
+  "description": "Session handoff for coding agents: context warning in real tokens, transcript archive before compaction, a handoff skill and a check on stop.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Adrià Martínez",
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test test/handoff.test.mjs" }
+}
